@@ -1,5 +1,6 @@
 # FINI Projects
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/fini-net/fini-projects/badge)](https://scorecard.dev/viewer/?uri=github.com/fini-net/fini-projects)
 [![GitHub Issues](https://img.shields.io/github/issues/fini-net/fini-projects)](https://github.com/fini-net/fini-projects/issues)
 [![GitHub branches](https://badgen.net/github/branches/fini-net/fini-projects)](https://github.com/fini-net/fini-projects/branches)
 
